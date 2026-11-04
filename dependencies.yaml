@@ -51,4 +51,4 @@ socrates-spectral:
 
 ukca:
     source: git@github.com:ajones244/ukca.git
-    ref: e09971f2c58f3f72bdfa0698b5f13f535fe6dd89
+    ref: 64bd7bdb57751d3cc6baf807ff149f6f868d5dc3
